@@ -68,12 +68,7 @@ public:
         CTreeParameter::m_generation = 1;
         CTreeParameter::m_nextId = 0;
         CTreeParameter::m_event.clear();
-        CTreeParameter::m_defaultSpecification = {
-            .s_low = 0,                 // Will need updating if it
-            .s_high = 100,              // changes in TreeParameter.cpp
-            .s_chans = 100,
-            .s_units = "Chans"
-        };
+        CTreeParameter::m_defaultSpecification = CTreeParameter::SharedData(0, 100, 100, "Chans");
     }
     void tearDown() {
         CTreeParameter::m_parameterDictionary.clear();
@@ -81,12 +76,7 @@ public:
         CTreeParameter::m_generation = 1;
         CTreeParameter::m_nextId = 0;
         CTreeParameter::m_event.clear();
-        CTreeParameter::m_defaultSpecification = {
-            .s_low = 0,                 // Will need updating if it
-            .s_high = 100,              // changes in TreeParameter.cpp
-            .s_chans = 100,
-            .s_units = "Chans"
-        };
+        CTreeParameter::m_defaultSpecification = CTreeParameter::SharedData(0, 100, 100, "Chans");
 
     }
 protected:

@@ -23,6 +23,7 @@
 #include <vector>
 #include <map>
 #include <cstdint>
+#include <string>
 
 namespace frib {
     namespace analysis {

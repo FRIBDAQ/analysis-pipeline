@@ -78,12 +78,7 @@ namespace frib {
         //   -   setDefaultUnits
         // m_defaultSpecification store those defaults:
         
-        CTreeParameter::SharedData CTreeParameter::m_defaultSpecification = {
-            .s_low = 0,
-            .s_high = 100,
-            .s_chans = 100,
-            .s_units = "Chans"
-        };
+        CTreeParameter::SharedData CTreeParameter::m_defaultSpecification(0, 100, 100, "");
         /**
          * implement CTreeParameter::SharedData
          */

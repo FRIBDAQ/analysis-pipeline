@@ -19,7 +19,7 @@ include_HEADERS=TreeParameter.h TreeParameterArray.h TreeVariable.h \
 libfribCore_la_CPPFLAGS=@TCL86_CFLAGS@ @TCLPLUS_CFLAGS@ -std=c++11
 libfribCore_la_LDFLAGS=@TCL86_LIBS@ @TCLPLUS_LIBS@ 
 
-noinst_PROGRAMS=treeparamtests treevartests configtests iotests \
+check_PROGRAMS=treeparamtests treevartests configtests iotests \
 	testOutput testInput sorttests testSort \
 	passthruTest testWorker1 testParinput testWorker2
 

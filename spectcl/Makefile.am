@@ -8,7 +8,7 @@ libSpecTclFramework_la_LDFLAGS=@top_builddir@/base/libfribCore.la
 include_HEADERS = BufferDecoder.h Analyzer.h Event.h EventProcessor.h \
 	SpecTclWorker.h SpecTclTypes.h
 
-noinst_PROGRAMS=eventTests workerTests spectclTest
+check_PROGRAMS=eventTests workerTests spectclTest
 
 eventTests_SOURCES=TestRunner.cpp eventtests.cpp
 eventTests_CPPFLAGS=@CPPUNIT_CFLAGS@ -I@top_srcdir@/base
